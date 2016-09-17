@@ -5,14 +5,14 @@
 
 
 **# Shelter **
-    publlic List<Shelter> listAllShelter()
-    publlic Boolean addShelter(Shelter)
-    publlic List<Attributes> listShelterAttributes()
+          publlic List<Shelter> listAllShelter()
+          publlic Boolean addShelter(Shelter)
+          publlic List<Attributes> listShelterAttributes()
 
 
 **# Assesment **
-    publlic List<Attributes> listAssesmentAttributes()
-    publlic void insert(Assesment)
+              publlic List<Attributes> listAssesmentAttributes()
+              publlic void insert(Assesment)
 
 **# Login **
 
