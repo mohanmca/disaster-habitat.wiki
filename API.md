@@ -5,6 +5,7 @@
 
 
 **# Shelter **
+
           publlic List<Shelter> listAllShelter()
           publlic Boolean addShelter(Shelter)
           publlic List<Attributes> listShelterAttributes()
